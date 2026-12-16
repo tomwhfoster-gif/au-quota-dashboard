@@ -13,14 +13,12 @@ import argparse
 import csv
 import json
 import sys
-import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-import requests
-
 sys.path.insert(0, str(Path(__file__).parent))
 from daff_usage import SOURCE_URL, LayoutChanged, parse_usage_page  # noqa: E402
+from fetch import get_page  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "daff"
@@ -41,22 +39,6 @@ EXPECTED_QUOTAS = {
     "eu-uk-us-red-meat/uk-sheepmeat", "eu-uk-us-red-meat/us-beef-combined",
     "ia-cepa/live-male-cattle", "jaepa/bovine-offal", "ai-ecta/almonds/fcfs",
 }
-
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; au-quota-dashboard/0.1; public data tracker)"}
-
-
-def fetch(url: str, attempts: int = 3) -> str:
-    last = None
-    for i in range(attempts):
-        try:
-            r = requests.get(url, headers=HEADERS, timeout=60)
-            r.raise_for_status()
-            return r.text
-        except requests.RequestException as e:
-            last = e
-            time.sleep(10 * (i + 1))
-    raise RuntimeError(f"Could not fetch {url}: {last}")
-
 
 def validate(records, meta, today: date) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
@@ -166,12 +148,17 @@ def main() -> int:
     today = date.fromisoformat(args.today) if args.today else now.astimezone().date()
 
     try:
-        html = Path(args.html).read_text(encoding="utf-8") if args.html else fetch(SOURCE_URL)
+        if args.html:
+            html, route = Path(args.html).read_text(encoding="utf-8"), "saved file"
+        else:
+            html, route = get_page(SOURCE_URL, must_contain="Quota position")
     except Exception as e:  # noqa: BLE001
         print(f"FETCH FAILED: {e}")
         return 2
+    print(f"Page fetched via: {route}")
     try:
         records, meta = parse_usage_page(html, reference=today)
+        meta["fetched_via"] = route
     except LayoutChanged as e:
         print(f"PAGE LAYOUT CHANGED: {e}")
         return 3
