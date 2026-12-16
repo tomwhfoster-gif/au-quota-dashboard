@@ -15,11 +15,11 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -27,13 +27,13 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
-      - name: Test the parser against the saved page
+      - name: Test the parsers against saved pages
         run: python -m pytest -q
 
       - name: Fetch and check the live DAFF page
         run: python scraper/run_daff.py
 
-      - name: Save any new figures
+      - name: Save current figures
         run: |
           git config user.name "quota-bot"
           git config user.email "quota-bot@users.noreply.github.com"
@@ -42,5 +42,18 @@ jobs:
             echo "No new figures today."
           else
             git commit -m "DAFF quota data $(date -u +%F)"
+            git push
+          fi
+
+      - name: Fetch DAFF historical year-end pages
+        run: python scraper/run_daff_history.py
+
+      - name: Save history
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "History unchanged."
+          else
+            git commit -m "DAFF year-end history $(date -u +%F)"
             git push
           fi
