@@ -72,6 +72,13 @@ def main() -> int:
         + "\n".join(f"{r.quota_id} {r.quota_year}: {r.flags}" for r in flagged) + "\n",
         encoding="utf-8")
     print(f"OK: {len(all_rows)} year-end rows saved, {len(flagged)} flagged")
+
+    # In-year positions from archived copies of the usage page. Never fails the run.
+    try:
+        import run_daff_archive
+        run_daff_archive.run()
+    except Exception as e:  # noqa: BLE001
+        print(f"archive step skipped: {type(e).__name__}: {e}")
     return 0
 
 
