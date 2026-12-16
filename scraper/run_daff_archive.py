@@ -33,13 +33,26 @@ HEADERS = {"User-Agent": "au-quota-dashboard/0.1 (public quota tracker; github.c
 FIELDS = list(ArchivedPosition.__dataclass_fields__)
 
 
+def _cdx(url: str) -> str:
+    """Ask the archive for its list of copies of one page, retrying if it's busy."""
+    last = None
+    for attempt in range(4):
+        try:
+            r = requests.get(CDX, params={"url": url, "fl": "timestamp,original", "filter": "statuscode:200",
+                                          "collapse": "digest"}, headers=HEADERS, timeout=(20, 90))
+            print(f"archive: copy list for {url}: HTTP {r.status_code}")
+            r.raise_for_status()
+            return r.text
+        except requests.RequestException as e:
+            last = e
+            time.sleep(30 * (attempt + 1))
+    raise RuntimeError(f"copy list unavailable for {url}: {type(last).__name__}: {last}")
+
+
 def list_captures() -> list[tuple[str, str]]:
     caps = []
     for url in PAGE_URLS:
-        r = requests.get(CDX, params={"url": url, "fl": "timestamp,original", "filter": "statuscode:200",
-                                      "collapse": "digest"}, headers=HEADERS, timeout=60)
-        r.raise_for_status()
-        for line in r.text.splitlines():
+        for line in _cdx(url).splitlines():
             parts = line.split(" ")
             if len(parts) == 2:
                 caps.append((parts[0], parts[1]))
@@ -74,6 +87,11 @@ def _fmt(v):
 
 def run() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
+    try:
+        all_captures = list_captures()
+    except Exception as e:  # noqa: BLE001
+        print(f"archive: could not list captures ({e}); skipping this run, nothing changed")
+        return
     done = set()
     if DONE.exists():
         with DONE.open(encoding="utf-8") as f:
@@ -86,11 +104,7 @@ def run() -> None:
         with DONE.open(encoding="utf-8") as f:
             # failed reads are retried on later runs
             done = {row["capture"] for row in csv.DictReader(f) if row["status"].startswith("ok")}
-    try:
-        captures = [c for c in list_captures() if c[0] not in done]
-    except Exception as e:  # noqa: BLE001
-        print(f"archive: could not list captures ({e}); skipping this run")
-        return
+    captures = [c for c in all_captures if c[0] not in done]
     print(f"archive: {len(captures)} captures not yet read; reading up to {MAX_PER_RUN}")
     reference = load_reference()
 
