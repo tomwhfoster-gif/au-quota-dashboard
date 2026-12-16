@@ -17,15 +17,17 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-from daff_archive import CDX, PAGE_URLS, ArchivedPosition, parse_capture, quota_year_for, settle_units  # noqa: E402
+from daff_archive import (CDX, PAGE_URLS, ArchivedPosition, check_against_year_end, parse_capture,  # noqa: E402
+                          quota_year_for, settle_units)
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "daff"
 OUT = DATA / "archive_snapshots.csv"
 DONE = DATA / "archive_captures_done.csv"
 HISTORY = DATA / "history_final.csv"
-MAX_PER_RUN = 40
-PAUSE_SECONDS = 4
+MAX_PER_RUN = 25
+VERSION = "v2"   # bump when the reader changes, so every capture is read again
+PAUSE_SECONDS = 6
 HEADERS = {"User-Agent": "au-quota-dashboard/0.1 (public quota tracker; github.com/tomwhfoster-gif/au-quota-dashboard)"}
 
 FIELDS = list(ArchivedPosition.__dataclass_fields__)
@@ -75,7 +77,15 @@ def run() -> None:
     done = set()
     if DONE.exists():
         with DONE.open(encoding="utf-8") as f:
-            done = {row["capture"] for row in csv.DictReader(f)}
+            statuses = [row["status"] for row in csv.DictReader(f)]
+        if any(not st.endswith(f"[{VERSION}]") for st in statuses if st.startswith("ok")):
+            print(f"archive: reader updated to {VERSION}; starting the archive backfill again")
+            DONE.unlink()
+            OUT.unlink(missing_ok=True)
+    if DONE.exists():
+        with DONE.open(encoding="utf-8") as f:
+            # failed reads are retried on later runs
+            done = {row["capture"] for row in csv.DictReader(f) if row["status"].startswith("ok")}
     try:
         captures = [c for c in list_captures() if c[0] not in done]
     except Exception as e:  # noqa: BLE001
@@ -93,20 +103,30 @@ def run() -> None:
     for ts, original in captures[:MAX_PER_RUN]:
         status, n = "ok", 0
         try:
-            r = requests.get(f"https://web.archive.org/web/{ts}id_/{original}", headers=HEADERS, timeout=(10, 60))
-            r.raise_for_status()
+            r = None
+            for attempt in range(2):
+                try:
+                    r = requests.get(f"https://web.archive.org/web/{ts}id_/{original}", headers=HEADERS, timeout=(20, 60))
+                    r.raise_for_status()
+                    break
+                except requests.RequestException:
+                    if attempt == 1:
+                        raise
+                    time.sleep(45)
             cap_date = date(int(ts[:4]), int(ts[4:6]), int(ts[6:8]))
             rows, layout = parse_capture(r.text, cap_date)
             for row in rows:
                 if not row["as_at"] or row["shipped"] is None or not row["total"]:
                     continue
-                row["year"] = quota_year_for(row["quota_id"], row["name"], row["as_at"])
+                row["year"] = quota_year_for(row["quota_id"], row["name"], row["as_at"],
+                                             row.get("header", "") + " " + (row.get("year_label") or ""))
             rows = [x for x in rows if "year" in x]
             settle_units(rows, reference)
             if layout == "current":   # current-layout tables are in tonnes unless the check above said kg
                 for row in rows:
                     if row["scale"] is None:
                         row["scale"] = 1.0
+            rows = check_against_year_end([x for x in rows if x["scale"]], reference)
             for row in rows:
                 if row["scale"] is None or (row["quota_id"], row["as_at"]) in existing:
                     continue
@@ -118,7 +138,7 @@ def run() -> None:
                     unit=unit, quota_total=total, shipped=shipped,
                     pct_shipped=round(100 * shipped / total, 2) if total else None, layout=layout))
                 n += 1
-            status = f"ok ({layout} layout, {n} new rows)"
+            status = f"ok ({layout} layout, {n} new rows) [{VERSION}]"
         except Exception as e:  # noqa: BLE001
             status = f"failed: {type(e).__name__}: {str(e)[:120]}"
         print(f"archive: {ts} {status}")

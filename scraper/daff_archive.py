@@ -111,9 +111,9 @@ def parse_old_layout(html: str, capture_date: date) -> list[dict]:
             qid = _quota_id(page, name)
             if page == "fta-dairy" and pool:
                 letter = _dairy_letter(name)
-                base = FTA_DAIRY_LETTERS.get(letter, "").split("/")[0] if letter else ""
-                if base:
-                    qid = f"eu-uk-us-dairy/{base}/{pool}"
+                mapped = FTA_DAIRY_LETTERS.get(letter, "") if letter else ""
+                if "/" in mapped:  # only quotas that are split into pools today
+                    qid = f"eu-uk-us-dairy/{mapped.split('/')[0]}/{pool}"
             if page == "ai-ecta" and name.lower().startswith("cotton") and pool:
                 qid = f"ai-ecta/cotton/{pool}"
             out.append({"quota_id": qid, "name": name, "as_at": as_at,
@@ -138,12 +138,18 @@ def parse_capture(html: str, capture_date: date) -> tuple[list[dict], str]:
     return parse_old_layout(html, capture_date), "old"
 
 
-def quota_year_for(quota_id: str, name: str, as_at: str) -> str:
+def quota_year_for(quota_id: str, name: str, as_at: str, header: str = "") -> str:
     m = re.search(r"\((\d{4}-\d{2})\)", name)
     if m:
         return m.group(1)
     d = date.fromisoformat(as_at)
-    if quota_id.startswith("jaepa/"):          # Japanese fiscal year, April to March
+    if quota_id.startswith("jaepa/"):
+        # JAEPA tables name the agreement year (Year 1 = 2014, April to March).
+        # DAFF sometimes shows the new year's table before 1 April, so trust this first.
+        y = re.search(r"Year\W+(\d+)", header)
+        if y:
+            return str(2013 + int(y.group(1)))
+        # otherwise Japanese fiscal year, April to March
         return str(d.year if d.month >= 4 else d.year - 1)
     if quota_id in ("eu-uk-us-red-meat/eu-hqb", "eu-uk-us-red-meat/uk-hqb"):  # July to June
         start = d.year if d.month >= 7 else d.year - 1
@@ -174,3 +180,32 @@ def settle_units(rows: list[dict], reference_totals: dict[str, dict[str, float]]
                 scale = 1.0
         r["scale"] = scale
     return rows
+
+
+def check_against_year_end(rows: list[dict], reference: dict[str, dict[str, float]]) -> list[dict]:
+    """Drop rows whose quota total doesn't match the year-end total for the
+    year we assigned. Early in a year DAFF sometimes still shows last year's
+    tables (or a stale table left over from an older year), and those would
+    otherwise be filed under the wrong year.
+
+    A table showing last year's totals in January to March is kept, filed
+    under last year, because it's that year's closing position.
+    """
+    kept = []
+    for r in rows:
+        ref = reference.get(r["quota_id"], {})
+        total_t = r["total"] / r["scale"]
+        if not ref or r["year"] not in ref:
+            kept.append(r)
+            continue
+        if abs(total_t - ref[r["year"]]) <= 0.01 * ref[r["year"]]:
+            kept.append(r)
+            continue
+        if re.fullmatch(r"\d{4}", r["year"]) and int(r["as_at"][5:7]) <= 3:
+            prev = str(int(r["year"]) - 1)
+            if prev in ref and abs(total_t - ref[prev]) <= 0.01 * ref[prev]:
+                r["year"] = prev
+                kept.append(r)
+                continue
+        r["dropped"] = f"total {total_t:g} does not match {r['year']} year-end total {ref[r['year']]:g}"
+    return kept
