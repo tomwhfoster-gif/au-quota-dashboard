@@ -1,0 +1,18 @@
+Figures on DAFF's historical pages that don't add up. They are kept as published.
+
+a-uk-fta/wheat-and-meslin 2025: shipped identical to 2024
+ai-ecta/oranges-and-mandarins/fcfs 2023: negative shipped figure; DAFF shows 41% but figures give -41.49%
+eu-uk-us-dairy/cheddar-h/allocated 2017: total minus shipped does not equal balance
+eu-uk-us-dairy/cream-m/fcfs 2023: total minus shipped does not equal balance
+eu-uk-us-dairy/ice-cream-i/fcfs 2023: total minus shipped does not equal balance
+eu-uk-us-dairy/other-dairy-products-l/fcfs 2018: DAFF shows 26% but figures give 19.79%
+eu-uk-us-dairy/other-dairy-products-l/fcfs 2022: shipped shown as 'Add'
+eu-uk-us-red-meat/eu-hqb 2016-17: total minus shipped does not equal balance
+ia-cepa/lemons-and-limes 2022: DAFF shows 12% but figures give 12373.9%; shipped exceeds quota
+ia-cepa/potatoes 2024: DAFF shows 0% but figures give 14.75%
+jaepa/bovine-offal 2016: DAFF shows 99.7% but figures give 96.53%
+jaepa/pork 2019: DAFF shows 33% but figures give 3.34%
+jaepa/pork 2020: DAFF shows 36% but figures give 3.6%
+jaepa/pork 2022: DAFF shows 20% but figures give 2.01%
+jaepa/poultry 2017: shipped identical to 2016
+jaepa/preserved-prepared-meats-2 2017: DAFF shows 45% but figures give 55.34%
