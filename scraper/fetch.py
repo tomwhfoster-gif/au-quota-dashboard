@@ -2,8 +2,9 @@
 
 The DAFF site does not answer GitHub's servers reliably (first run timed out),
 so this tries, in order:
-  1. a normal request with full browser headers
-  2. a request that mimics Chrome's network fingerprint (curl_cffi)
+  1. a request that mimics Chrome's network fingerprint (curl_cffi), which
+     is what worked on the first live run
+  2. a normal request with full browser headers
   3. the Internet Archive: ask it to save a fresh copy, then read that copy
 
 It returns the page and the name of the route that worked, so the run log
@@ -68,7 +69,7 @@ def _archive(url, must_contain, log, max_age_hours=36):
     raise RuntimeError("no archive copy recent enough")
 
 
-ROUTES = [("direct", _direct), ("chrome-fingerprint", _impersonate), ("internet-archive", _archive)]
+ROUTES = [("chrome-fingerprint", _impersonate), ("direct", _direct), ("internet-archive", _archive)]
 
 
 def get_page(url: str, must_contain: str, log=print) -> tuple[str, str]:
