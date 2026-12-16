@@ -1,0 +1,46 @@
+name: Update DAFF quota data
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # daily, about 8:17am Canberra time (AEDT)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Test the parser against the saved page
+        run: python -m pytest -q
+
+      - name: Fetch and check the live DAFF page
+        run: python scraper/run_daff.py
+
+      - name: Save any new figures
+        run: |
+          git config user.name "quota-bot"
+          git config user.email "quota-bot@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new figures today."
+          else
+            git commit -m "DAFF quota data $(date -u +%F)"
+            git push
+          fi
