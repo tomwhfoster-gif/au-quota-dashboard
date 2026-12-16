@@ -73,6 +73,13 @@ def main() -> int:
         encoding="utf-8")
     print(f"OK: {len(all_rows)} year-end rows saved, {len(flagged)} flagged")
 
+    # Monthly red meat export statistics. Never fails the run.
+    try:
+        import run_meat_exports
+        run_meat_exports.run()
+    except Exception as e:  # noqa: BLE001
+        print(f"meat export step skipped: {type(e).__name__}: {e}")
+
     # In-year positions from archived copies of the usage page. Never fails the run.
     try:
         import run_daff_archive

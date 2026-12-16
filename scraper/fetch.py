@@ -86,3 +86,22 @@ def get_page(url: str, must_contain: str, log=print) -> tuple[str, str]:
             errors.append(f"{name}: {type(e).__name__}: {e}")
             log(f"  {name} failed: {type(e).__name__}: {e}")
     raise RuntimeError("All routes failed:\n  " + "\n  ".join(errors))
+
+
+def get_bytes(url: str, log=print) -> bytes:
+    """Download a file (e.g. an Excel report), Chrome route first, then a plain request."""
+    errors = []
+    try:
+        from curl_cffi import requests as creq
+        r = creq.get(url, impersonate="chrome", timeout=60)
+        r.raise_for_status()
+        return r.content
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"chrome-fingerprint: {type(e).__name__}: {e}")
+    try:
+        r = requests.get(url, headers=BROWSER_HEADERS, timeout=(10, 60))
+        r.raise_for_status()
+        return r.content
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"direct: {type(e).__name__}: {e}")
+    raise RuntimeError(f"Could not download {url}: " + " | ".join(errors))
