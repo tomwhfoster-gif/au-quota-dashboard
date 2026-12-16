@@ -23,7 +23,7 @@ REF = {  # year-end totals in tonnes, as in history_final.csv
 def prepared(name, cap):
     rows, layout = parse_capture((FIX / name).read_text(encoding="utf-8"), cap)
     for r in rows:
-        r["year"] = quota_year_for(r["quota_id"], r["name"], r["as_at"])
+        r["year"] = quota_year_for(r["quota_id"], r["name"], r["as_at"], r.get("header", ""))
     settle_units(rows, REF)
     return {r["quota_id"]: r for r in rows}, layout
 
@@ -68,3 +68,25 @@ def test_current_layout_capture_uses_daily_parser():
 def test_jaepa_fiscal_year():
     assert quota_year_for("jaepa/pork", "Pork", "2018-02-10") == "2017"
     assert quota_year_for("jaepa/pork", "Pork", "2018-04-10") == "2018"
+
+
+def test_jaepa_year_from_header_beats_date():
+    # 29 March 2018 page already showing the Year 5 (2018) table
+    assert quota_year_for("jaepa/pork", "Pork", "2018-03-29", "Total quota for Year 5 (tonnes)") == "2018"
+
+
+def test_stale_tables_dropped_or_refiled():
+    from daff_archive import check_against_year_end
+    ref = {"q/a": {"2018": 713, "2019": 756}}
+    rows = [
+        {"quota_id": "q/a", "year": "2019", "as_at": "2019-10-29", "total": 713000, "scale": 1000},  # stale: dropped
+        {"quota_id": "q/a", "year": "2019", "as_at": "2019-01-03", "total": 713000, "scale": 1000},  # closing 2018: refiled
+        {"quota_id": "q/a", "year": "2019", "as_at": "2019-05-01", "total": 756000, "scale": 1000},  # fine
+    ]
+    kept = check_against_year_end(rows, ref)
+    assert [(r["as_at"], r["year"]) for r in kept] == [("2019-01-03", "2018"), ("2019-05-01", "2019")]
+
+
+def test_goya_has_no_pool():
+    rows, _ = prepared("archive_usage_2021-06.html", date(2021, 6, 1))
+    assert all("goya-cheese-z/" not in q for q in rows)
