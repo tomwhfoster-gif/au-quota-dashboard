@@ -80,6 +80,13 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(f"meat export step skipped: {type(e).__name__}: {e}")
 
+    # Beef safeguard estimates (China, Korea) and Japan tracker. Never fails the run.
+    try:
+        import run_safeguards
+        run_safeguards.run()
+    except Exception as e:  # noqa: BLE001
+        print(f"safeguard step skipped: {type(e).__name__}: {e}")
+
     # In-year positions from archived copies of the usage page. Never fails the run.
     try:
         import run_daff_archive
