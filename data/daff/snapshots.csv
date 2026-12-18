@@ -62,3 +62,10 @@ jaepa/preserved-prepared-meats-2,2026-12-07,2026-12-16,Year 13,8300,35,8264,0.42
 jaepa/apple-juice,2026-12-07,2026-12-16,Year 13,1600,41,1558,2.56,
 jaepa/orange-juice,2026-12-07,2026-12-16,Year 13,1300,0,1300,0,
 jaepa/honey,2026-12-07,2026-12-16,Year 13,160,11,148,6.88,
+eu-uk-us-red-meat/eu-hqb,2026-12-18,2026-12-18,2026-27,3389,2149,1239,63.41,
+eu-uk-us-red-meat/uk-hqb,2026-12-18,2026-12-18,2026-27,3761,0,3761,0,
+eu-uk-us-red-meat/eu-sheepmeat,2026-12-18,2026-12-18,,5851,5760,90,98.44,
+eu-uk-us-red-meat/uk-sheepmeat,2026-12-18,2026-12-18,,13335,12771,563,95.77,
+eu-uk-us-red-meat/us-beef-wto,2026-12-18,2026-12-18,,378214,,,,FULL
+eu-uk-us-red-meat/us-beef-fta,2026-12-18,2026-12-18,,71695,,,,FULL
+eu-uk-us-red-meat/us-beef-combined,2026-12-18,2026-12-18,,449909,501603,-51694,111.49,
