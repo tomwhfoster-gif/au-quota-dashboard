@@ -6,8 +6,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/beef-meat": {
   "first_seen": "2026-12-16",
@@ -16,8 +16,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/butter": {
   "first_seen": "2026-12-16",
@@ -26,8 +26,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/cheese-and-curd": {
   "first_seen": "2026-12-16",
@@ -36,8 +36,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/milk-cream-yoghurt-and-whey": {
   "first_seen": "2026-12-16",
@@ -46,8 +46,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/rice-broken": {
   "first_seen": "2026-12-16",
@@ -56,8 +56,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/rice-long-grain": {
   "first_seen": "2026-12-16",
@@ -66,8 +66,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/sheep-meat": {
   "first_seen": "2026-12-16",
@@ -76,8 +76,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "allocated",
-  "table_title": "Quota position for allocated A-UK FTA (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for allocated A-UK FTA (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/sugar": {
   "first_seen": "2026-12-16",
@@ -86,8 +86,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "allocated",
-  "table_title": "Quota position for allocated A-UK FTA (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for allocated A-UK FTA (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "a-uk-fta/wheat-and-meslin": {
   "first_seen": "2026-12-16",
@@ -96,8 +96,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served A-UK FTA products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served A-UK FTA products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/almonds/fcfs": {
   "first_seen": "2026-12-16",
@@ -106,8 +106,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/cotton/allocated": {
   "first_seen": "2026-12-16",
@@ -116,8 +116,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "allocated",
-  "table_title": "Quota position for allocated AI-ECTA cotton (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for allocated AI-ECTA cotton (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/cotton/fcfs": {
   "first_seen": "2026-12-16",
@@ -126,8 +126,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA cotton (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA cotton (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/lentils/fcfs/quarter-1": {
   "first_seen": "2026-12-16",
@@ -136,8 +136,8 @@
   "sub_period": "Quarter 1 (Jan - Mar)",
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/lentils/fcfs/quarter-2": {
   "first_seen": "2026-12-16",
@@ -146,8 +146,8 @@
   "sub_period": "Quarter 2 (Apr - Jun)",
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/lentils/fcfs/quarter-3": {
   "first_seen": "2026-12-16",
@@ -156,8 +156,8 @@
   "sub_period": "Quarter 3 (Jul - Sep)",
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/lentils/fcfs/quarter-4": {
   "first_seen": "2026-12-16",
@@ -166,8 +166,8 @@
   "sub_period": "Quarter 4 (Oct - Dec)",
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/oranges-and-mandarins/fcfs": {
   "first_seen": "2026-12-16",
@@ -176,8 +176,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "ai-ecta/pears/fcfs": {
   "first_seen": "2026-12-16",
@@ -186,8 +186,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served AI-ECTA products (as at 7 December)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served AI-ECTA products (as at 21 December)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/american-cheese-a/fcfs": {
   "first_seen": "2026-12-16",
@@ -196,8 +196,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/butter-b/allocated": {
   "first_seen": "2026-12-16",
@@ -206,8 +206,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "allocated",
-  "table_title": "Quota position for allocated US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for allocated US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/butter-b/new-entrant": {
   "first_seen": "2026-12-16",
@@ -216,8 +216,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "new entrant",
-  "table_title": "Quota position for New Entrant US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for New Entrant US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/cheddar-h/allocated": {
   "first_seen": "2026-12-16",
@@ -226,8 +226,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "allocated",
-  "table_title": "Quota position for allocated US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for allocated US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/cheddar-h/new-entrant": {
   "first_seen": "2026-12-16",
@@ -236,8 +236,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "new entrant",
-  "table_title": "Quota position for New Entrant US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for New Entrant US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/condensed-milk-d/fcfs": {
   "first_seen": "2026-12-16",
@@ -246,8 +246,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/cream-m/fcfs": {
   "first_seen": "2026-12-16",
@@ -256,8 +256,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/eu-cheddar-bulk-e": {
   "first_seen": "2026-12-16",
@@ -266,8 +266,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/eu-cheese-for-processing-p": {
   "first_seen": "2026-12-16",
@@ -276,8 +276,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/european-cheese-u/fcfs": {
   "first_seen": "2026-12-16",
@@ -286,8 +286,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/ice-cream-i/fcfs": {
   "first_seen": "2026-12-16",
@@ -296,8 +296,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/nspf-cheese-n": {
   "first_seen": "2026-12-16",
@@ -306,8 +306,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/other-cheese-o/fcfs": {
   "first_seen": "2026-12-16",
@@ -316,8 +316,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/other-dairy-products-l/fcfs": {
   "first_seen": "2026-12-16",
@@ -326,8 +326,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/other-milk-powders-f/fcfs": {
   "first_seen": "2026-12-16",
@@ -336,8 +336,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/skim-milk-powder-k/fcfs": {
   "first_seen": "2026-12-16",
@@ -346,8 +346,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/swiss-cheese-t/fcfs": {
   "first_seen": "2026-12-16",
@@ -356,8 +356,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": "first come first served",
-  "table_title": "Quota position for first come first served US FTA dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for first come first served US FTA dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/uk-cheddar-bulk": {
   "first_seen": "2026-12-16",
@@ -366,8 +366,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/uk-cheese-for-processing": {
   "first_seen": "2026-12-16",
@@ -376,8 +376,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/us-cheddar-cheese-c": {
   "first_seen": "2026-12-16",
@@ -386,8 +386,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/us-granular-cheese-g": {
   "first_seen": "2026-12-16",
@@ -396,8 +396,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-dairy/us-swiss-cheese-s": {
   "first_seen": "2026-12-16",
@@ -406,8 +406,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for WTO dairy products (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for WTO dairy products (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/eu-hqb": {
   "first_seen": "2026-12-16",
@@ -417,7 +417,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/eu-sheepmeat": {
   "first_seen": "2026-12-16",
@@ -427,7 +427,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/uk-hqb": {
   "first_seen": "2026-12-16",
@@ -437,7 +437,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/uk-sheepmeat": {
   "first_seen": "2026-12-16",
@@ -447,7 +447,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/us-beef-combined": {
   "first_seen": "2026-12-16",
@@ -457,7 +457,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "note": "Beef exports to the US are unlimited under AUSFTA since 2023; above the combined amount the AUSFTA safeguard can apply if US price conditions are met."
  },
  "eu-uk-us-red-meat/us-beef-fta": {
@@ -468,7 +468,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "eu-uk-us-red-meat/us-beef-wto": {
   "first_seen": "2026-12-16",
@@ -478,7 +478,7 @@
   "unit": "t",
   "pool": null,
   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/carrots": {
   "first_seen": "2026-12-16",
@@ -487,8 +487,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/feed-grains": {
   "first_seen": "2026-12-16",
@@ -497,8 +497,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/lemons-and-limes": {
   "first_seen": "2026-12-16",
@@ -507,8 +507,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/live-male-cattle": {
   "first_seen": "2026-12-16",
@@ -517,8 +517,8 @@
   "sub_period": null,
   "unit": "head",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/mandarins-clementines-wilkings-and-similar-citrus-hybrids": {
   "first_seen": "2026-12-16",
@@ -527,8 +527,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/oranges": {
   "first_seen": "2026-12-16",
@@ -537,8 +537,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "ia-cepa/potatoes": {
   "first_seen": "2026-12-16",
@@ -547,8 +547,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "2026 Quota position for IA-CEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "2026 Quota position for IA-CEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/apple-juice": {
   "first_seen": "2026-12-16",
@@ -557,8 +557,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/bovine-offal": {
   "first_seen": "2026-12-16",
@@ -567,8 +567,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/honey": {
   "first_seen": "2026-12-16",
@@ -577,8 +577,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/orange-juice": {
   "first_seen": "2026-12-16",
@@ -587,8 +587,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/pork": {
   "first_seen": "2026-12-16",
@@ -597,8 +597,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/poultry": {
   "first_seen": "2026-12-16",
@@ -607,8 +607,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/preserved-prepared-meats-1": {
   "first_seen": "2026-12-16",
@@ -617,8 +617,8 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  },
  "jaepa/preserved-prepared-meats-2": {
   "first_seen": "2026-12-16",
@@ -627,7 +627,7 @@
   "sub_period": null,
   "unit": "t",
   "pool": null,
-  "table_title": "Quota position for JAEPA commodities (as at 7 December 2026)",
-  "last_seen": "2026-12-20"
+  "table_title": "Quota position for JAEPA commodities (as at 21 December 2026)",
+  "last_seen": "2026-12-21"
  }
 }
