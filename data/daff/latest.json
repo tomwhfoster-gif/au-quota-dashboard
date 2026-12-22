@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-21T21:49:46+00:00",
+ "fetched_at": "2026-12-22T21:45:27+00:00",
  "source_url": "https://www.agriculture.gov.au/biosecurity-trade/export/from-australia/quota/usage",
- "page_last_updated": "2026-12-21",
+ "page_last_updated": "2026-12-22",
  "tables_parsed": 13,
  "records": [
   {
@@ -778,31 +778,31 @@
   {
    "quota_id": "eu-uk-us-red-meat/eu-hqb",
    "agreement": "EU/UK/US red meat",
-   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
+   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 22 December 2026)",
    "quota_name": "EU HQB (2026-27)",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": "2026-27",
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 3389.0,
-   "shipped": 2149.0,
-   "balance": 1239.0,
-   "pct_shipped": 63.41,
+   "shipped": 2199.0,
+   "balance": 1189.0,
+   "pct_shipped": 64.89,
    "status": null,
    "extra": {
-    "pct_shipped_reported": 63.0,
+    "pct_shipped_reported": 64.0,
     "non_quota": 0.0
    }
   },
   {
    "quota_id": "eu-uk-us-red-meat/uk-hqb",
    "agreement": "EU/UK/US red meat",
-   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
+   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 22 December 2026)",
    "quota_name": "UK HQB (2026-27)",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": "2026-27",
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 3761.0,
    "shipped": 0.0,
    "balance": 3761.0,
@@ -816,31 +816,31 @@
   {
    "quota_id": "eu-uk-us-red-meat/eu-sheepmeat",
    "agreement": "EU/UK/US red meat",
-   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
+   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 22 December 2026)",
    "quota_name": "EU Sheepmeat",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": null,
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 5851.0,
-   "shipped": 5760.0,
-   "balance": 90.0,
-   "pct_shipped": 98.44,
+   "shipped": 5724.0,
+   "balance": 126.0,
+   "pct_shipped": 97.83,
    "status": null,
    "extra": {
-    "pct_shipped_reported": 98.0,
+    "pct_shipped_reported": 97.0,
     "non_quota": 0.0
    }
   },
   {
    "quota_id": "eu-uk-us-red-meat/uk-sheepmeat",
    "agreement": "EU/UK/US red meat",
-   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 18 December 2026)",
+   "table_title": "Quota position for EU & UK HQB (WTO), EU & UK (WTO) sheepmeat (as at 22 December 2026)",
    "quota_name": "UK (WTO) Sheepmeat",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": null,
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 13335.0,
    "shipped": 12771.0,
    "balance": 563.0,
@@ -854,12 +854,12 @@
   {
    "quota_id": "eu-uk-us-red-meat/us-beef-wto",
    "agreement": "EU/UK/US red meat",
-   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
+   "table_title": "US beef (WTO + AUSFTA) position (as at 22 December 2026)",
    "quota_name": "US Beef (WTO)",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": null,
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 378214.0,
    "shipped": null,
    "balance": null,
@@ -867,18 +867,18 @@
    "status": "FULL",
    "extra": {
     "combined_total": 449909.0,
-    "shipped_combined": 501603.0
+    "shipped_combined": 501551.0
    }
   },
   {
    "quota_id": "eu-uk-us-red-meat/us-beef-fta",
    "agreement": "EU/UK/US red meat",
-   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
+   "table_title": "US beef (WTO + AUSFTA) position (as at 22 December 2026)",
    "quota_name": "US Beef (FTA)",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": null,
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 71695.0,
    "shipped": null,
    "balance": null,
@@ -886,22 +886,22 @@
    "status": "FULL",
    "extra": {
     "combined_total": 449909.0,
-    "shipped_combined": 501603.0
+    "shipped_combined": 501551.0
    }
   },
   {
    "quota_id": "eu-uk-us-red-meat/us-beef-combined",
    "agreement": "EU/UK/US red meat",
-   "table_title": "US beef (WTO + AUSFTA) position (as at 18 December 2026)",
+   "table_title": "US beef (WTO + AUSFTA) position (as at 22 December 2026)",
    "quota_name": "US Beef (WTO + FTA combined)",
    "sub_period": null,
    "unit": "t",
    "quota_year_label": null,
-   "as_at": "2026-12-18",
+   "as_at": "2026-12-22",
    "quota_total": 449909.0,
-   "shipped": 501603.0,
-   "balance": -51694.0,
-   "pct_shipped": 111.49,
+   "shipped": 501551.0,
+   "balance": -51642.0,
+   "pct_shipped": 111.48,
    "status": null,
    "extra": {
     "note": "Beef exports to the US are unlimited under AUSFTA since 2023; above the combined amount the AUSFTA safeguard can apply if US price conditions are met."
